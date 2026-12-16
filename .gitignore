@@ -1,0 +1,31 @@
+# Unreal Engine build products and local caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+**/Build/*/FileOpenOrder/
+**/Content/Developers/
+**/Content/Collections/Local/
+
+# Generated IDE files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.VC.db
+*.vcxproj*
+*.code-workspace
+
+# Local tools and temporary files
+/Temp/
+__pycache__/
+.venv/
+*.log
+*.tmp
+*.blend[0-9]*
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

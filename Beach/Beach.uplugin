@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Beach",
+  "Description": "Beach level and its assets.",
+  "Category": "Levels",
+  "CanContainContent": true,
+  "EnabledByDefault": false,
+  "Plugins": [
+    {
+      "Name": "InterchangeAssets",
+      "Enabled": true
+    }
+  ]
+}
